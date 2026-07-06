@@ -1,0 +1,13 @@
+# dependencies
+node_modules
+
+# build output
+dist
+
+# editor / OS stuff
+.vscode
+.idea
+.DS_Store
+
+# local env files (not using any right now, just in case)
+*.local
